@@ -4,6 +4,7 @@ Welcome to the Movimiento-Browniano-y-Proceso-de-Wiener wiki!
 
 ---
 ***Angel Gerardo Hernández Cruz***
+---
 **Benemérita Universidad Autónoma de Puebla**
 
 El botanista Robert Brown, observó al microscopio en 1827 un extraño movimiento que sufrían las partículas de polen que lo desconcertó, noto que las partículas se movían a través del líquido; pero no fue capaz de determinar los mecanismos que provocaron este movimiento. Sin embargo no fue sino hasta 1905 que Albert Einstein, estudiando este fenómeno, postuló que los granos de polen, a pesar de ser lo suficientemente grandes como para ser vistos en el microscopio, eran lo suficientemente pequeños como para que fuesen “golpeados” por la energía cinética-térmica de las moléculas que los rodeaban.

@@ -1,6 +1,6 @@
 Welcome to the Movimiento-Browniano-y-Proceso-de-Wiener wiki!
 
-# Movimiento Browniano y el proceso de Wiener
+# Movimiento Browniano y el Proceso de Wiener
 
 ---
 ***Angel Gerardo Hernández Cruz***

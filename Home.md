@@ -3,7 +3,7 @@ Welcome to the Movimiento-Browniano-y-Proceso-de-Wiener wiki!
 # Movimiento Browniano y el Proceso de Wiener
 
 ---
-***Angel Gerardo Hernández Cruz***
+***Angel Hernández***
 ---
 **Benemérita Universidad Autónoma de Puebla**
 
